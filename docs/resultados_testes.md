@@ -1,6 +1,6 @@
 # Resultados dos Testes – API NoviGest v6
 
-**Data de execução:** 2026-03-09 11:34:34  
+**Data de execução:** 2026-03-10 10:49:11  
 **Base URL:** `https://tactiscloud.no-ip.net:31506/novigest-api`  
 **Token:** `userId=13563, integracao=GENERICA, versao=FULL, data=2026-03-04 10:49`  
 **Header de autenticação:** `novigest-api-token`  
@@ -29,9 +29,9 @@
 | 7 | Listar entidades | `GET` | `/entidades` | 400 | ❌ |
 | 8 | Listar atos | `GET` | `/atos` | 400 | ❌ |
 | 9 | Listar atos e médicos | `GET` | `/atos/medicos` | 400 | ❌ |
-| 10 | Listar vagas disponíveis | `GET` | `/vagas?dataInicio=2026-03-11&dataFim=2026-03-23&clinicaId=3` | 400 | ❌ |
-| 11 | Listar consultas por período | `GET` | `/consultas?dataInicio=2026-03-02&dataFim=2026-03-09&clinicaId=3` | 400 | ❌ |
-| 12 | Listar aniversariantes | `GET` | `/aniversariantes?dataInicio=2026-03-09&dataFim=2026-03-09` | 400 | ❌ |
+| 10 | Listar vagas disponíveis | `GET` | `/vagas?dataInicio=2026-03-12&dataFim=2026-03-24&clinicaId=3` | 400 | ❌ |
+| 11 | Listar consultas por período | `GET` | `/consultas?dataInicio=2026-03-03&dataFim=2026-03-10&clinicaId=3` | 400 | ❌ |
+| 12 | Listar aniversariantes | `GET` | `/aniversariantes?dataInicio=2026-03-10&dataFim=2026-03-10` | 400 | ❌ |
 | 13 | Pesquisar paciente por contacto (919000000) | `GET` | `/pacientes?contacto=919000000` | 400 | ❌ |
 | 14 | Pesquisar paciente por ID (1) | `GET` | `/pacientes?pacienteId=1` | 400 | ❌ |
 | 15 | Listar consultas do paciente 1 | `GET` | `/consultas?pacienteId=1` | 400 | ❌ |
@@ -47,7 +47,7 @@
   "status": 400,
   "codigo": "NG009",
   "message": "Operação não permitida.",
-  "timestamp": "2026-03-09T11:34:34.163"
+  "timestamp": "2026-03-10T10:49:11.129"
 }
 ```
 
@@ -60,7 +60,7 @@
   "status": 400,
   "codigo": "NG009",
   "message": "Operação não permitida.",
-  "timestamp": "2026-03-09T11:34:34.220"
+  "timestamp": "2026-03-10T10:49:11.195"
 }
 ```
 
@@ -112,7 +112,7 @@
   "status": 400,
   "codigo": "NG008",
   "message": "Parâmetro(s) clinicaId, medicoId, atoId, especialidadeId ou contacto necessário(s)",
-  "timestamp": "2026-03-09T11:34:34.292"
+  "timestamp": "2026-03-10T10:49:11.336"
 }
 ```
 
@@ -135,8 +135,8 @@
       "nome": "Medicina Dentária"
     },
     "marcacao": {
-      "aceitaPedido": false,
-      "aceitaMarcacao": false
+      "aceitaPedido": true,
+      "aceitaMarcacao": true
     },
     "reagendar": {
       "aceitaPedido": true,
@@ -160,8 +160,8 @@
       "nome": "Medicina Dentária"
     },
     "marcacao": {
-      "aceitaPedido": false,
-      "aceitaMarcacao": f
+      "aceitaPedido": true,
+      "aceitaMarcacao": true
 ```
 
 ### Listar especialidades
@@ -173,7 +173,7 @@
   "status": 400,
   "codigo": "NG009",
   "message": "Operação não permitida.",
-  "timestamp": "2026-03-09T11:34:34.414"
+  "timestamp": "2026-03-10T10:49:11.468"
 }
 ```
 
@@ -186,7 +186,7 @@
   "status": 400,
   "codigo": "NG009",
   "message": "Operação não permitida.",
-  "timestamp": "2026-03-09T11:34:34.458"
+  "timestamp": "2026-03-10T10:49:11.528"
 }
 ```
 
@@ -199,7 +199,7 @@
   "status": 400,
   "codigo": "NG009",
   "message": "Operação não permitida.",
-  "timestamp": "2026-03-09T11:34:34.493"
+  "timestamp": "2026-03-10T10:49:11.595"
 }
 ```
 
@@ -212,33 +212,33 @@
   "status": 400,
   "codigo": "NG009",
   "message": "Operação não permitida.",
-  "timestamp": "2026-03-09T11:34:34.547"
+  "timestamp": "2026-03-10T10:49:11.639"
 }
 ```
 
 ### Listar vagas disponíveis
 
-> Período: 2026-03-11 → 2026-03-23. NG009 se não permitido.
+> Período: 2026-03-12 → 2026-03-24. NG009 se não permitido.
 
 ```json
 {
   "status": 400,
   "codigo": "NG009",
   "message": "Operação não permitida.",
-  "timestamp": "2026-03-09T11:34:34.588"
+  "timestamp": "2026-03-10T10:49:11.677"
 }
 ```
 
 ### Listar consultas por período
 
-> Período: 2026-03-02 → 2026-03-09. NG009 se não permitido.
+> Período: 2026-03-03 → 2026-03-10. NG009 se não permitido.
 
 ```json
 {
   "status": 400,
   "codigo": "NG009",
   "message": "Operação não permitida.",
-  "timestamp": "2026-03-09T11:34:34.631"
+  "timestamp": "2026-03-10T10:49:11.737"
 }
 ```
 
@@ -251,7 +251,7 @@
   "status": 400,
   "codigo": "NG009",
   "message": "Operação não permitida.",
-  "timestamp": "2026-03-09T11:34:34.676"
+  "timestamp": "2026-03-10T10:49:11.801"
 }
 ```
 
@@ -264,7 +264,7 @@
   "status": 400,
   "codigo": "NG009",
   "message": "Operação não permitida.",
-  "timestamp": "2026-03-09T11:34:34.723"
+  "timestamp": "2026-03-10T10:49:11.852"
 }
 ```
 
@@ -277,7 +277,7 @@
   "status": 400,
   "codigo": "NG009",
   "message": "Operação não permitida.",
-  "timestamp": "2026-03-09T11:34:34.774"
+  "timestamp": "2026-03-10T10:49:11.890"
 }
 ```
 
@@ -290,6 +290,6 @@
   "status": 400,
   "codigo": "NG009",
   "message": "Operação não permitida.",
-  "timestamp": "2026-03-09T11:34:34.831"
+  "timestamp": "2026-03-10T10:49:11.944"
 }
 ```

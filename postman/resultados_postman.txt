@@ -1,0 +1,598 @@
+
+============================================
+🔹 Listar clínicas
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/clinicas
+   ✅ Status: 200
+   Resposta: [
+  {
+    "id": 3,
+    "nome": "IAL",
+    "morada": "RUA FARIA DE GUIMARÃES, 450 ",
+    "localidade": "PORTO",
+    "codPostal1": "4000",
+    "codPostal2": "250",
+    "telefone": "",
+    "telemovel": "",
+    "email": "",
+    "coordenadas": "",
+    "googlePlaceId": "",
+    "geralMarcacao": false,
+    "geralPedido": false
+  },
+  {
+    "id": 1,
+    "nome": "Instituto Areluna",
+    "morada": "RUA JULIO DINIS, 194 R/C",
+    "localidade": "PORTO ",
+    "codPostal1": "4050",
+    "codPostal2": "024",
+    "telefone": "220430090",
+    "telemovel": "",
+    "email": "",
+    "coordenadas": "",
+    "googlePlaceId": "",
+    "geralMarcacao": false,
+    "geralPedido": false
+  }
+]
+
+============================================
+🔹 Listar médicos clínica 3
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/medicos?clinicaId=3
+   ✅ Status: 200
+   Resposta: [
+  {
+    "id": 79,
+    "nome": "ANA BEATRIZ",
+    "tituloNome": "ANA BEATRIZ",
+    "email": "",
+    "telefone": "",
+    "telemovel": "",
+    "ativo": true,
+    "especialidade": {
+      "id": 1,
+      "nome": "Medicina Dentária"
+    },
+    "marcacao": {
+      "aceitaPedido": true,
+      "aceitaMarcacao": true
+    },
+    "reagendar": {
+      "aceitaPedido": true,
+      "aceitaMarcacao": true
+    },
+    "desmarcar": {
+      "aceitaPedido": true,
+      "aceitaMarcacao": true
+    }
+  },
+  {
+    "id": 66,
+    "nome": "ANALYCE SILVA",
+    "tituloNome": "ANALYCE SILVA",
+    "email": "",
+    "telefone": "",
+    "telemovel": "",
+    "ativo": true,
+    "especialidade": {
+      "id": 1,
+      "nome": "Medicina Dentária"
+    },
+    "marcacao": {
+      "aceitaPedido": true,
+      "aceitaMarcacao": true
+
+============================================
+🔹 Especialidades
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/consultas/especialidades
+   ✅ Status: 200
+   Resposta: [
+  {
+    "id": 2,
+    "nome": "Estética Facial"
+  },
+  {
+    "id": 1,
+    "nome": "Medicina Dentária"
+  }
+]
+
+============================================
+🔹 Vagas
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/consultas/vagas?clinicaId=3&dataInicio=2026-03-10&dataFim=2026-03-20
+   ✅ Status: 200
+   Resposta: [
+  {
+    "medico": {
+      "id": 3,
+      "nome": "DRA.ARETHUZA LUNA"
+    },
+    "clinica": {
+      "id": 3,
+      "nome": "IAL",
+      "geralMarcacao": false,
+      "geralPedido": false
+    },
+    "dataHora": "2026-03-10 09:30",
+    "duracao": 30
+  },
+  {
+    "medico": {
+      "id": 3,
+      "nome": "DRA.ARETHUZA LUNA"
+    },
+    "clinica": {
+      "id": 3,
+      "nome": "IAL",
+      "geralMarcacao": false,
+      "geralPedido": false
+    },
+    "dataHora": "2026-03-10 10:00",
+    "duracao": 30
+  },
+  {
+    "medico": {
+      "id": 3,
+      "nome": "DRA.ARETHUZA LUNA"
+    },
+    "clinica": {
+      "id": 3,
+      "nome": "IAL",
+      "geralMarcacao": false,
+      "geralPedido": false
+    },
+    "dataHora": "2026-03-10 10:30",
+    "duracao": 30
+  },
+  {
+    "medico": {
+      "id": 3,
+      "
+
+============================================
+🔹 Consultas Todas
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/consultas/todas?clinicaId=3
+   ❌ Status: 400
+   Resposta: {
+  "status": 400,
+  "codigo": "NG008",
+  "message": "Parâmetro(s) dataInicio e dataFim  necessário(s)",
+  "timestamp": "2026-03-10T10:49:35.330"
+}
+
+============================================
+🔹 Pacientes Aniversários
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/pacientes/aniversarios?data=2026-03-10
+   ✅ Status: 200
+   Resposta: [
+  {
+    "id": 7429,
+    "nome": "JAIME ANTÓNIO ALVES VEIGA",
+    "nomePrimeiroUltimo": "JAIME VEIGA",
+    "dataNascimento": "1952-03-10",
+    "ativo": true,
+    "telemovel": "",
+    "telefone": "",
+    "email": "",
+    "idioma": "",
+    "consentSmsAniv": true,
+    "consentSmsMarcacoes": true,
+    "consentSmsMarketing": true
+  },
+  {
+    "id": 2891,
+    "nome": "MONICA SANTOS",
+    "nomePrimeiroUltimo": "MONICA SANTOS",
+    "dataNascimento": "1973-03-10",
+    "ativo": true,
+    "telemovel": "+447586800927",
+    "telefone": "",
+    "email": "",
+    "idioma": "",
+    "consentSmsAniv": true,
+    "consentSmsMarcacoes": true,
+    "consentSmsMarketing": true
+  },
+  {
+    "id": 4926,
+    "nome": "IAN RODRIGO RAMOS THIVES",
+    "nomePrimeiroUltimo": "IAN THIVES",
+    "dataNascimento": "1978-03-10
+
+============================================
+🔹 Pacientes Pesquisa Contacto
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/pacientes/pesquisa?contacto=919000000
+   ✅ Status: 200
+   Resposta: []
+
+============================================
+🔹 Pacientes Pesquisa Nome
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/pacientes/pesquisa?nome=Pedro
+   ❌ Status: 400
+   Resposta: {
+  "status": 400,
+  "codigo": "NG008",
+  "message": "Parâmetro(s) nif, pacienteId ou contacto necessário(s)",
+  "timestamp": "2026-03-10T10:49:35.481"
+}
+
+============================================
+🔹 Pacientes Consultas
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/pacientes/consultas?pacienteId=1
+   ✅ Status: 200
+   Resposta: [
+  {
+    "paciente": {
+      "id": 1,
+      "nome": "DÉBORA RAFAELA PINTO FARIA",
+      "dataNascimento": "1997-08-25",
+      "nacionalidade": "PRT",
+      "nif": "260377139",
+      "sns": "192120593",
+      "ativo": true,
+      "morada": "RUA DONA LAURINDA FERREIRA DE MAGALHÃES 35",
+      "codPostal1": "4815",
+      "codPostal2": "353",
+      "localidade": "MOREIRA DE CÓNEGOS",
+      "telemovel": "+351914691174",
+      "telefone": "",
+      "emergencia": "",
+      "outro": "",
+      "email": "deborafaria97@hotmail.com",
+      "idioma": "",
+      "clinica": {
+        "id": 1,
+        "nome": "Instituto Areluna",
+        "geralMarcacao": false,
+        "geralPedido": false
+      },
+      "entidadePrincipal": {
+        "id": 1,
+        "nome": "Particular",
+        "abreviatura": "Particula
+
+============================================
+🔹 Entidades Ativas
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/entidades/ativas
+   ✅ Status: 200
+   Resposta: [
+  {
+    "id": 2,
+    "nome": "ADSE_RL",
+    "abreviatura": "ADSE_RL",
+    "podeMarcar": false
+  },
+  {
+    "id": 4,
+    "nome": "SAMS QUADROS",
+    "abreviatura": "SAMS_Q",
+    "podeMarcar": false
+  },
+  {
+    "id": 1,
+    "nome": "Particular",
+    "abreviatura": "Particular",
+    "podeMarcar": true
+  }
+]
+
+============================================
+🔹 Consultas Atos
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/consultas/atos
+   ✅ Status: 200
+   Resposta: [
+  {
+    "id": 6,
+    "nome": "AVAL. ORAL",
+    "descricao": ""
+  },
+  {
+    "id": 26,
+    "nome": "INS/R FIXO",
+    "descricao": ""
+  },
+  {
+    "id": 19,
+    "nome": "ALINHADOR",
+    "descricao": ""
+  },
+  {
+    "id": 23,
+    "nome": "CONTROLO",
+    "descricao": "ORTODONTIA"
+  },
+  {
+    "id": 20,
+    "nome": "FOTOS ORT",
+    "descricao": ""
+  },
+  {
+    "id": 16,
+    "nome": "ESCANEAR",
+    "descricao": ""
+  },
+  {
+    "id": 22,
+    "nome": "MOLDAGEM",
+    "descricao": ""
+  },
+  {
+    "id": 5,
+    "nome": "TRAB/LAB",
+    "descricao": ""
+  },
+  {
+    "id": 4,
+    "nome": "DOC/ORT/AL",
+    "descricao": ""
+  },
+  {
+    "id": 9,
+    "nome": "FOTOESTÉTI",
+    "descricao": ""
+  },
+  {
+    "id": 8,
+    "nome": "ESTÉTICA",
+    "descricao": ""
+  },
+  {
+    "id": 10,
+    "nome": "PÓS ESTET.",
+  
+
+============================================
+🔹 Consultas Estados
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/consultas/estados
+   ✅ Status: 200
+   Resposta: [
+  {
+    "id": 13,
+    "nome": "Em curso",
+    "titulo": "OUTRAS"
+  },
+  {
+    "id": 1,
+    "nome": "Marcada",
+    "titulo": "OUTRAS"
+  },
+  {
+    "id": 11,
+    "nome": "Concluida",
+    "titulo": "REALIZADAS"
+  },
+  {
+    "id": 4,
+    "nome": "Presente",
+    "titulo": "OUTRAS"
+  },
+  {
+    "id": 6,
+    "nome": "Faltou",
+    "titulo": "FALTAS"
+  },
+  {
+    "id": 8,
+    "nome": "Anulada",
+    "titulo": "INATIVAS"
+  },
+  {
+    "id": 10,
+    "nome": "Atrasada",
+    "titulo": "OUTRAS"
+  },
+  {
+    "id": 5,
+    "nome": "URGENTE",
+    "titulo": "OUTRAS"
+  },
+  {
+    "id": 12,
+    "nome": "Lançada",
+    "titulo": "REALIZADAS"
+  },
+  {
+    "id": 2,
+    "nome": "Confirmada",
+    "titulo": "OUTRAS"
+  },
+  {
+    "id": 3,
+    "nome": "A Confirmar",
+    "titulo": "OUTRAS"
+  },
+  {
+    "id": 7,
+    "nom
+
+============================================
+🔹 Consultas Atos e Medicos
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/consultas/atosemedicos
+   ✅ Status: 200
+   Resposta: [
+  {
+    "ato": {
+      "id": 40,
+      "nome": "ATO API",
+      "descricao": "Exemplo Ato API",
+      "especialidade": {
+        "id": 1,
+        "nome": "Medicina Dentária"
+      }
+    },
+    "medicos": [
+      {
+        "id": 79,
+        "nome": "ANA BEATRIZ",
+        "tituloNome": "ANA BEATRIZ",
+        "ativo": true
+      },
+      {
+        "id": 66,
+        "nome": "ANALYCE SILVA",
+        "tituloNome": "ANALYCE SILVA",
+        "ativo": true
+      },
+      {
+        "id": 92,
+        "nome": "DR MARCOS KAWASAKI",
+        "tituloNome": "DR MARCOS KAWASAKI",
+        "ativo": true
+      },
+      {
+        "id": 68,
+        "nome": "DR.GERSON GUERREIRO",
+        "tituloNome": "DR.GERSON GUERREIRO",
+        "ativo": true
+      },
+      {
+        "id": 2,
+        "nome": "DR.LEONARDO SARA
+
+============================================
+🔹 Consultas Ultimas
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/consultas/ultimas?dataInicio=2026-03-03&dataFim=2026-03-10
+   ✅ Status: 200
+   Resposta: [
+  {
+    "id": 13249,
+    "nome": "LOTEANA VICENTE",
+    "nomePrimeiroUltimo": "LOTEANA VICENTE",
+    "dataNascimento": "",
+    "ativo": true,
+    "telemovel": "+352661555242",
+    "telefone": "",
+    "email": "",
+    "idioma": "",
+    "consentSmsAniv": true,
+    "consentSmsMarcacoes": true,
+    "consentSmsMarketing": true
+  },
+  {
+    "id": 4057,
+    "nome": "GILBERTO DA CONCEIÇÃO PASSAGEM",
+    "nomePrimeiroUltimo": "GILBERTO PASSAGEM",
+    "dataNascimento": "1967-02-04",
+    "ativo": true,
+    "telemovel": "+351917393925",
+    "telefone": "",
+    "email": "LINA.FERREIRA@LIVE.COM.PT",
+    "idioma": "",
+    "consentSmsAniv": true,
+    "consentSmsMarcacoes": true,
+    "consentSmsMarketing": true
+  },
+  {
+    "id": 1130,
+    "nome": "ANA MARIA XERINDA DOS SANTOS",
+    "nomePrimeiroUltimo":
+
+============================================
+🔹 Consultas Pesquisa
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/consultas/pesquisa?dataInicio=2026-03-03&dataFim=2026-03-10
+   ✅ Status: 200
+   Resposta: []
+
+============================================
+🔹 Orçamentos Pesquisa
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/orcamentos/pesquisa?dataInicio=2026-03-03&dataFim=2026-03-10
+   ✅ Status: 200
+   Resposta: [
+  {
+    "id": 38068,
+    "docref": "P/03802",
+    "total": 5875.0,
+    "estadoDecisao": "APROVADO",
+    "estadoPlano": "EM_CURSO",
+    "titulo": "",
+    "descricao": "",
+    "medico": {
+      "id": 66,
+      "nome": "ANALYCE SILVA",
+      "tituloNome": "ANALYCE SILVA",
+      "ativo": true
+    },
+    "prevFecho": "",
+    "site": {
+      "id": 1,
+      "nome": "Instituto Areluna",
+      "geralMarcacao": false,
+      "geralPedido": false
+    },
+    "paciente": {
+      "id": 8562,
+      "nome": "CLAUDINEIA FERREIRA DA SILVA",
+      "nomePrimeiroUltimo": "CLAUDINEIA SILVA",
+      "dataNascimento": "1976-02-14",
+      "ativo": true,
+      "telemovel": "+351917710036",
+      "telefone": "",
+      "email": "NEIAFSILVA7@GMAIL.COM",
+      "idioma": "",
+      "consentSmsAniv": true,
+      "consentS
+
+============================================
+🔹 Comunicacao Tipos
+   GET https://tactiscloud.no-ip.net:31506/novigest-api/comunicacao/tipos
+   ✅ Status: 200
+   Resposta: [
+  {
+    "nome": "CHAMADA",
+    "estados": [
+      {
+        "nome": "RECEBIDA"
+      },
+      {
+        "nome": "NÃO ATENDIDA"
+      },
+      {
+        "nome": "ATENDIDA"
+      }
+    ]
+  },
+  {
+    "nome": "CONVERSA",
+    "estados": [
+      {
+        "nome": "PRESENCIAL"
+      }
+    ]
+  },
+  {
+    "nome": "EMAIL",
+    "estados": [
+      {
+        "nome": "RECEBIDO"
+      },
+      {
+        "nome": "ERRO"
+      },
+      {
+        "nome": "ENVIADO"
+      }
+    ]
+  },
+  {
+    "nome": "SMS",
+    "estados": [
+      {
+        "nome": "SMS_NAO_ENTREGUE"
+      },
+      {
+        "nome": "SMS_IGNORADO"
+      },
+      {
+        "nome": "SMS_ERRO"
+      },
+      {
+        "nome": "SMS_ENVIADO"
+      },
+      {
+        "nome": "SMS_ENTREGUE"
+      },
+      {
+        "nome": "RECEBIDO"
+      }
+    ]
+
